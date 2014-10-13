@@ -13,6 +13,7 @@ Times and dates for workshops TBA
   * 11:45-12:00 | Encoding exercise 
     * Markup an Enrico Caruso postcard
 * **Workshop III: VRA Core & Exhibition Requirements** // Thursday, Nov. 13, 10:00am - 12:30pm
+  * Instructor: Sara Sterkenburg
   * 10:00-10:15 | Review yesterday's encoding exercise
   * 10:15-11:15 | A deeper look at VRA Core 4.0
     * Encoding Practice
