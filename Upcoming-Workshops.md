@@ -1,4 +1,4 @@
-Times and dates for workshops TBA
+Times and dates for workshops are subject to change:
 
 * **Workshop I: Intro to Github** // Monday, Nov. 10 (time TBA)
   * Instructor: Ramona Romero
