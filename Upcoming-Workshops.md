@@ -1,9 +1,9 @@
 Times and dates for workshops are subject to change:
 
-* **Workshop I: Intro to Github** // Monday, Nov. 10 (time TBA)
+* **Workshop I: Intro to Github** // Tuesday, Nov. 11, 10:00am-12:00pm
   * Instructor: Ramona Romero
   * Curators: sign-up with [Github](https://github.com/) & email username to Ramona prior to workshop
-* **Workshop II: Writing and Editing XML** // Wednesday, Nov. 12 10:00am - 12:00pm
+* **Workshop II: Writing and Editing XML** // Wednesday, Nov. 12, 10:00am - 12:00pm
   * Instructor: Cliff Anderson
   * 10:00-10:15 | What is XML?
   * 10:15-10:45 | Using oXygen XML Editor
