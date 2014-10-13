@@ -6,6 +6,7 @@
   * They should be lively & engaging, too!
 * Keep in mind that items are to be selected for their _national_ significance
 * Vet your descriptions through the [Hemingway App](http://www.hemingwayapp.com/), an automated tool that will check your descriptions for passive text, complex or hard to understand sentence structure, fragments, and opportunities to simplify word choice
+  * You should aim for your description to score 'in the green.'
 
 # Case Descriptions 
 
