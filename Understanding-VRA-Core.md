@@ -2,7 +2,7 @@ The metadata schema used by the exhibits program is [VRA Core 4.0](http://www.lo
 
 _Most, if not all, elements below are capable of holding further sub-elements in the XML schema. While these are not required, they are highly encouraged!_ Only top-level fields are explicitly required. 
 
-Recommended controlled vocabularies for use within your XML records are listed beneath the fields they apply to. Descriptions of these are taken directly here: [VRA Element Description](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf).
+Recommended controlled vocabularies for use within your XML records are listed beneath the fields they apply to. Descriptions of these are taken directly from [VRA Element Description](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf).
 
 
 * **Title (Required / Not repeatable)** – The title or identifying phrase given to a Work or an Image. For complex works or series the title may refer to a discrete component or unit within the larger entity (a print from a series, a panel from a fresco cycle, a building within a temple complex) or may identify only the larger entity itself. 
