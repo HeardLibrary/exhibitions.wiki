@@ -1,6 +1,6 @@
 Times and dates for workshops TBA
 
-* **Workshop I: Intro to Github** // Nov. 4, 2-3:30 pm
+* **Workshop I: Intro to Github** // November 4, 2:00-3:30 pm?
   * Curators: sign-up with [Github](https://github.com/) & email username to Cliff or Ramona prior to workshop
 * **Workshop II: Writing and Editing XML** // (sometime b/w Nov. 10-14?; times tentative)
   * 9:00-9:30 | What is XML?
