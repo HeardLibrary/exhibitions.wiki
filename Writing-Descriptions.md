@@ -11,5 +11,6 @@
 # Case Descriptions 
 
 * A single 50-100 word description for each physical exhibit case will also be required. These descriptions will stand in for the entire story being told in the case, and no item-level descriptions will be shown on the physical labels. 
+  * _They are, however, still required for your item-level XML files_
 * All of the above rules for item descriptions also apply to case descriptions
 
