@@ -1,4 +1,4 @@
-Look [here](https://gist.github.com/sterkenburgsara/34343b70805f0e853db8) for workshop details.
+Please check [here](https://gist.github.com/sterkenburgsara/34343b70805f0e853db8) for workshop details.
 
 * **Intro to Github**
   * Tuesday, Nov. 11, 10:00am-12:00pm
