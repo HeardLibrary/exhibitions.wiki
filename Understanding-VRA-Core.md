@@ -1,6 +1,6 @@
 The metadata schema used by the exhibits program is [VRA Core 4.0](http://www.loc.gov/standards/vracore/vra.xsd). 
 
-_Most, if not all, elements below are capable of holding further sub-elements in the XML schema. While these are not required, they are highly encouraged!_ Only top-level fields are explicitly required. 
+_Most, if not all elements below, are capable of holding further sub-elements in the XML schema. While these are not required, they are highly encouraged!_ Only top-level fields are explicitly required. 
 
 Recommended controlled vocabularies for use within your XML records are listed beneath the fields they apply to. Descriptions of these are taken directly from [VRA Element Description](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf).
 
