@@ -14,7 +14,7 @@
 * Photography
   * Book: [From Daguerre to Digital: 150 Years of Classic Cameras](http://www.worldcat.org/title/from-daguerre-to-digital-150-years-of-classic-cameras/oclc/801076115&referer=brief_results)
   * Book: [The Changing Face of Portrait Photography: From Daguerreotype to Digital](http://www.worldcat.org/title/changing-face-of-portrait-photography-from-daguerreotype-to-digital/oclc/835552373)
-    * [NMAH write-up of article](http://americanhistory.si.edu/press/fact-sheets/%E2%80%9C-changing-face-portrait-photography-daguerreotype-digital%E2%80%9D)
+    * [NMAH write-up](http://americanhistory.si.edu/press/fact-sheets/%E2%80%9C-changing-face-portrait-photography-daguerreotype-digital%E2%80%9D)
   * See also: Florida Memory Project - [Daguerreotype to Digital] (http://www.floridamemory.com/photographiccollection/photo_exhibits/photographic-processes/)
   * See also: Historic New Orleans Collection - [Daguerreotype to Digital](http://www.hnoc.org/photonola2013/)
   * See also: [Audio clip of Ballarat Camera Collector Roger Burrows](http://www.abc.net.au/local/photos/2012/05/15/3503464.htm)
