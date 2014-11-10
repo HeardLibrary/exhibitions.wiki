@@ -16,11 +16,8 @@
 				- [78 Tools for Writing and Previewing Markdown](http://mashable.com/2013/06/24/markdown-tools/)
 	- Tools and Setting in Github
 - Working with Repositories
-	- Forking
 	- Cloning
-	- Creating a Working Branch
 	- Working with files in the repository
 		- Working with the HelloWorld.md file
 			- Committing Changes
-			- Submitting a Pull Request
-	- Updating your local repository
+	- Sync, Sync, and then Sync some more!
