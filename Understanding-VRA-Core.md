@@ -25,7 +25,7 @@ Recommended controlled vocabularies for use within your XML records are listed b
   * Recommended vocabulary: [AAT](http://www.getty.edu/research/tools/vocabularies/aat/), [RBMS Vocabularies](http://www.rbms.info/committees/bibliographic_standards/controlled_vocabularies/index.shtml)
   * Be as specific as possible **if the information is known** (for example, “lithograph” rather than “print”)
 
-* **Culture (Repeatable / Not required)**: The name of the culture, people (ethnonym), or adjectival form of a country name from which an item originates, or the cultural context with which the item has been associated. 
+* **Cultural Context (Repeatable / Not required)**: The name of the culture, people (ethnonym), or adjectival form of a country name from which an item originates, or the cultural context with which the item has been associated. 
 
 * **Style Period (Repeatable / Not required)**: A defined style, historical period, group, school, dynasty, movement, etc. whose characteristics are represented in the item (i.e. Baroque, Italian, Art-Deco)
 
