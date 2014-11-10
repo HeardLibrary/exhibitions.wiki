@@ -24,7 +24,7 @@
   * [ArcGIS](https://www.arcgis.com/features/)
 * Flannery O'Connor Letters
   * See also: [Voltaire and the Enlightenment](http://republicofletters.stanford.edu/casestudies/voltaire.html)
-*Enrico Caruso Postcards
+* Enrico Caruso Postcards
   * [Neo4j](http://neo4j.com/)
   * [Neo4j GraphGist](http://gist.neo4j.org/)
 
