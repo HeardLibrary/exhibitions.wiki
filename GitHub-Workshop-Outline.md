@@ -10,7 +10,6 @@
 		- Desktop Client - [MAC](http://mac.github.com) & [Windows](http://window.github.com)
 	- Using Markdown to Communicate on GitHub
 		- [Markdown Syntax](http://http://daringfireball.net/projects/markdown/syntax)
-                - [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 		- Text Editors
 			- [Atom Editor](https://github.com/atom/atom)
 			- Markdown Editors
