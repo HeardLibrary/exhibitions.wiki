@@ -9,7 +9,7 @@
 		- Web Client - [GitHub.com](http://github.com)
 		- Desktop Client - [MAC](http://mac.github.com) & [Windows](http://windows.github.com)
 	- Using Markdown to Communicate on GitHub
-		- [Markdown Syntax](http://http://daringfireball.net/projects/markdown/syntax)
+		- [Markdown Syntax](http://daringfireball.net/projects/markdown/syntax)
 		- Text Editors
 			- [Atom Editor](https://github.com/atom/atom)
 			- Markdown Editors
