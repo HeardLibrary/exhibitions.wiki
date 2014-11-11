@@ -14,7 +14,7 @@
 			- [Atom Editor](https://github.com/atom/atom)
 			- Markdown Editors
 				- [78 Tools for Writing and Previewing Markdown](http://mashable.com/2013/06/24/markdown-tools/)
-	- Tools and Setting in Github
+	- Tools and Settings in Github
 - Working with Repositories
 	- Cloning
 	- Working with files in the repository
