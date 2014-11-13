@@ -1,1 +1,0 @@
-[Resources & Documentation on oXygen](http://www.oxygenxml.com/documentation.html)
