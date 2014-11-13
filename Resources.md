@@ -14,7 +14,7 @@
     * [RBGENR](http://www.rbms.info/committees/bibliographic_standards/controlled_vocabularies/genre/alphabetical_list.htm) (Rare Book Genre Form Headings)
   * Subjects
     * [LCSH](http://id.loc.gov/authorities/subjects.html) (Library of Congress Subject Headings)
-    * [TGM](http://www.loc.gov/pictures/collection/tgm/) (Thesaurus for Graphic Materials)
+    * [LCTGM](http://www.loc.gov/pictures/collection/tgm/) (Thesaurus for Graphic Materials)
   * Agents
     * [LCNAF](http://id.loc.gov/authorities/names.html) (Library of Congress Name Authority File)
     * [VIAF](http://viaf.org/) (Virtual International Authority File)
