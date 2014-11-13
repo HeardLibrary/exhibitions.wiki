@@ -2,7 +2,7 @@ The metadata schema used by the exhibits program is [VRA Core 4.0](http://www.lo
 
 Recommended controlled vocabularies for use within your XML records are listed under the Resources tab of the wiki. Descriptions of all elements are taken directly from [VRA Element Description](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf).
 
-# Minimal Elements Required for Exhibits Program:
+### Minimal Elements Required for Exhibits Program:
 |Element |Description|Vocabs|
 |:------------|:----------|:----------|
 |Agent        |The name(s) or other identifier(s) assigned to an individual(s), group(s), or corporate body/ies that has contributed to the design, creation, production, manufacture, or alteration of the work or image|ULAN, LCNAF, VIAF|
@@ -13,7 +13,7 @@ Recommended controlled vocabularies for use within your XML records are listed u
 |Rights |Information about the copyright status and the rights holder for a work, collection, or image. This can also include any restraints on use, contact or licensing information or other intellectual property statements as may be desired. If no information can be found, record: “copyright status unknown.”|   |
 
 
-#Other Elements
+### Other Elements
 |Element |Description|Vocabs|
 |:------------|:----------|:----------|
 |Cultural Context |The name of the culture, people (ethnonym), or adjectival form of a country name from which an item originates, or the cultural context with which the item has been associated.|AAT, ULAN|
