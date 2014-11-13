@@ -1,6 +1,6 @@
 The metadata schema used by the exhibits program is [VRA Core 4.0](http://www.loc.gov/standards/vracore/vra.xsd). 
 
-Recommended controlled vocabularies for use within your XML records are listed under the [Resources](https://github.com/HeardLibrary/exhibitions/wiki/Resources) tab of the wiki. Descriptions of all elements are taken directly from [VRA Element Description](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf).
+Recommended controlled vocabularies for use within your XML records are also listed under the [Resources](https://github.com/HeardLibrary/exhibitions/wiki/Resources) tab of the wiki. Descriptions of all elements are taken directly from [VRA Element Description](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf).
 
 ### Minimal Elements Required for Exhibits Program:
 |Element |Description|Vocabs|
