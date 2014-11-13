@@ -5,7 +5,8 @@
 # Metadata Resources
 * Oxygen
   * [oXygen shortcut keys](http://www.oxygenxml.com/doc/ug-editor/index.html#topics/preferences-menu-shortcut-keys.html)
-* Work Type
+
+* Work Type - **the acronyms below are the correct abbreviations to use in** vocab="XXXX" **attributes in your records**
   * [AAT](http://www.getty.edu/research/tools/vocabularies/aat/) (Art and Architecture Thesaurus)
   * [RBGENR](http://www.rbms.info/committees/bibliographic_standards/controlled_vocabularies/genre/alphabetical_list.htm) (Rare Book Genre Form Headings)
 * Subjects
