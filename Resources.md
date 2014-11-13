@@ -3,13 +3,19 @@
 * [Vanderbilt Manuscript Collections](http://www.library.vanderbilt.edu/special-collections/alphabeticallist.php)
 
 # Metadata Resources
-* [oXygen shortcut keys](http://www.oxygenxml.com/doc/ug-editor/index.html#topics/preferences-menu-shortcut-keys.html)
-* [Art & Architecture Thesaurus](http://www.getty.edu/research/tools/vocabularies/aat/)
-* [Rare Book Genre/Form Headings](http://www.rbms.info/committees/bibliographic_standards/controlled_vocabularies/genre/alphabetical_list.htm)
-* [LC Subject Headings](http://id.loc.gov/authorities/subjects.html)
-* [LC Name Authorities](http://id.loc.gov/authorities/names.html)
-* [Virtual International Authority File (VIAF)](http://viaf.org/)
-* [Thesaurus for Graphic Materials](http://www.loc.gov/pictures/collection/tgm/)
+* Oxygen
+  * [oXygen shortcut keys](http://www.oxygenxml.com/doc/ug-editor/index.html#topics/preferences-menu-shortcut-keys.html)
+* Work Type
+  * [AAT](http://www.getty.edu/research/tools/vocabularies/aat/) (Art and Architecture Thesaurus)
+  * [RBGENR](http://www.rbms.info/committees/bibliographic_standards/controlled_vocabularies/genre/alphabetical_list.htm) (Rare Book Genre Form Headings)
+* Subjects
+  * [LCSH](http://id.loc.gov/authorities/subjects.html) (Library of Congress Subject Headings)
+  * [TGM](http://www.loc.gov/pictures/collection/tgm/) (Thesaurus for Graphic Materials)
+* Agents
+  * [LCNAF](http://id.loc.gov/authorities/names.html) (Library of Congress Name Authority File)
+  * [VIAF](http://viaf.org/) (Virtual International Authority File)
+  * [ULAN](http://www.getty.edu/research/tools/vocabularies/ulan/) (Union List of Artists' Names)
+
 
 # Topic-Specific Resources
 * Photography
