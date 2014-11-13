@@ -1,4 +1,5 @@
 #GitHub Wisdom from the FAQ
+* Download Github for [Mac](https://mac.github.com/) or [Windows](https://windows.github.com/)
 * [Creating an issue](https://help.github.com/articles/creating-an-issue/)
 * [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 
