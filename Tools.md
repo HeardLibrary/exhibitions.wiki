@@ -2,7 +2,7 @@
 * Download Github for [Mac](https://mac.github.com/) or [Windows](https://windows.github.com/)
 * [Creating an issue](https://help.github.com/articles/creating-an-issue/)
 * [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
-* [Changing notification settings for Github](https://help.github.com/articles/watching-repositories/)
+* [Change your notification settings](https://help.github.com/articles/watching-repositories/) for Github
 
 #Markdown Tools
 * [Markdown Syntax](http://daringfireball.net/projects/markdown/syntax)
