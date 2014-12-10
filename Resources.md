@@ -9,7 +9,10 @@
 * [Element outline](http://www.loc.gov/standards/vracore/VRA_Core4_Outline.pdf)
 
 # Oxygen
+* [Download oXygen](http://www.oxygenxml.com/download_oxygenxml_editor.html)
 * [oXygen shortcut keys](http://www.oxygenxml.com/doc/ug-editor/index.html#topics/preferences-menu-shortcut-keys.html)
+* [Resources and documentation  on oXygen](http://www.oxygenxml.com/documentation.html)
+* [oXygen XML Forum](http://www.oxygenxml.com/forum/)
 
 # Controlled Vocabularies for Elements
     **NOTE:** the acronyms below are the correct abbreviations to use in vocab="XXXX" attributes in your records
