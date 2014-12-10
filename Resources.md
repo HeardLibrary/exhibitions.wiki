@@ -2,12 +2,16 @@
 * [Television News Archive](http://tvnews.vanderbilt.edu/)
 * [Vanderbilt Manuscript Collections](http://www.library.vanderbilt.edu/special-collections/alphabeticallist.php)
 
-# Metadata Resources
-* ### Oxygen
-  * [oXygen shortcut keys](http://www.oxygenxml.com/doc/ug-editor/index.html#topics/preferences-menu-shortcut-keys.html)
+# VRA Resources
+* [URL for VRA Core 4.0 schema (unrestricted)](http://www.loc.gov/standards/vracore/vra.xsd) to use in XML declaration at top of document in oXygen (or option to download to your desktop & call it locally.
+* [Intro to VRA Core](http://www.loc.gov/standards/vracore/VRA_Core4_Intro.pdf)
+* [VRA element description spec](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf)
+* [Element outline](http://www.loc.gov/standards/vracore/VRA_Core4_Outline.pdf)
 
-* ### Controlled Vocabularies for Elements
-  
+# Oxygen
+* [oXygen shortcut keys](http://www.oxygenxml.com/doc/ug-editor/index.html#topics/preferences-menu-shortcut-keys.html)
+
+# Controlled Vocabularies for Elements
     **NOTE:** the acronyms below are the correct abbreviations to use in vocab="XXXX" attributes in your records
   * Work Type
     * [AAT](http://www.getty.edu/research/tools/vocabularies/aat/) (Art and Architecture Thesaurus)
