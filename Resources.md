@@ -27,6 +27,17 @@
     * [VIAF](http://viaf.org/) (Virtual International Authority File)
     * [ULAN](http://www.getty.edu/research/tools/vocabularies/ulan/) (Union List of Artists' Names)
 
+# GitHub Resources
+* Download Github for [Mac](https://mac.github.com/) or [Windows](https://windows.github.com/)
+* [Help page on creating an issue on Github](https://help.github.com/articles/creating-an-issue/)
+* [Help page on closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
+* [Help page on changing your notification settings](https://help.github.com/articles/watching-repositories/)
+* [Curators' Github usernames](https://github.com/orgs/HeardLibrary/teams/curators)
+
+# Markdown Tools
+* [Markdown Syntax](http://daringfireball.net/projects/markdown/syntax)
+* [Github-flavored Markdown](https://help.github.com/articles/github-flavored-markdown/)
+* [Markdown Pad](http://markdownpad.com/) A markdown editor
 
 # Topic-Specific Resources
 * Photography
@@ -47,4 +58,3 @@
 
 # Label-Writing Resources
 * [The Punctuation Guide](http://www.thepunctuationguide.com/titles-of-works.html)
-
