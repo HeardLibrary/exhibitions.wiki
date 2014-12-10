@@ -21,8 +21,3 @@
 		- Working with the HelloWorld.md file
 			- Committing Changes
 	- Sync, Sync, and then Sync some more!
-
-1 This is my list  
-2 Isn't it awesome   
-3 Tesssssssst ....  
-4 cool beans
