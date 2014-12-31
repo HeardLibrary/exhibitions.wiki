@@ -44,6 +44,7 @@
   * Book: [The Changing Face of Portrait Photography: From Daguerreotype to Digital](http://www.worldcat.org/title/changing-face-of-portrait-photography-from-daguerreotype-to-digital/oclc/835552373)
   * See also: Florida Memory Project - [Daguerreotype to Digital] (http://www.floridamemory.com/photographiccollection/photo_exhibits/photographic-processes/)
   * See also: [Audio clip of Ballarat Camera Collector Roger Burrows](http://www.abc.net.au/local/photos/2012/05/15/3503464.htm)
+  * See also: Image Permanence Institute's [Graphics Atlas](http://www.graphicsatlas.org/), a resource that helps to ID and characterize prints and photographs
 * Minecraft
   * [Minecraft Wiki](http://minecraft.gamepedia.com/Minecraft_Wiki)
   * [3D Printing Minecraft](http://www.printcraft.org/)
