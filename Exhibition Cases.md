@@ -9,22 +9,22 @@
 |TBA|`@kismith`|     |Pedestal 127|
 
 
-### Visualizing Data
-|Topic|Curator|Notes| Case #s|
-|:-------|:----|:-----|-----:|
-|Letters of Flannery O'Connor|`@suellenstringer-hye`|     |112 or 115|
-|Enrico Caruso Postcards|`@MaryAnneC`,`@CarlaBeals`|    |112 or 115|
-|Maps |`@langsdlc`|       |113, 114|
-|Minecraft Project |`@CliffordAnderson`|     |Pedestals 110, 117, 119|
-
 ### Daguerre to Digital
 |Topic|Curator|Notes| Case #s|
 |:-------|:----|:-----|-----:|
-|TBA|`@MaryAnneC`,`@CarlaBeals`|     |102|
-|TBA|`@MaryAnneC`,`@CarlaBeals`|     |106, 107|
-|TBA|`@MaryAnneC`,`@CarlaBeals`|     |108|
-|TBA|`@MaryAnneC`,`@CarlaBeals`|     |109|
-|TBA|`@MaryAnneC`,`@CarlaBeals`|     |Pedestals 123, A001-7470|
+|TBA|`@MaryAnneC`,`@CarlaBeals`|    |112|
+|TBA|`@MaryAnneC`,`@CarlaBeals`|    |115|
+|TBA|`@MaryAnneC`,`@CarlaBeals`|    |113, 114|
+|TBA|TBA|     |Pedestals 110, 117, 119|
+
+### Visualizing Data
+|Topic|Curator|Notes| Case #s|
+|:-------|:----|:-----|-----:|
+|Letters of Flannery O'Connor|`@suellenstringer-hye`|     |102, 108, or 109|
+|Maps |`@langsdlc`|     |106, 107|
+|Enrico Caruso Postcards|`@MaryAnneC`,`@CarlaBeals`|     |102, 108, or 109|
+|Minecraft Project |`@CliffordAnderson`|     |102, 108, or 109|
+|TBA|TBA|     |Pedestals 123, A001-7470|
 
 ### Cops and Robbers
 |Topic|Curator|Notes| Case #s|
