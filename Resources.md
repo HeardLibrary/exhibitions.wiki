@@ -15,7 +15,8 @@
 * [oXygen XML Forum](http://www.oxygenxml.com/forum/)
 
 ## Controlled Vocabularies for Elements
-    **NOTE**: the acronyms below are the correct abbreviations to use in vocab="XXXX" attributes in your records
+
+**NOTE**: the acronyms below are the correct abbreviations to use in vocab="XXXX" attributes in your records
   * Work Type
     * [AAT](http://www.getty.edu/research/tools/vocabularies/aat/) (Art and Architecture Thesaurus)
     * [RBGENR](http://www.rbms.info/committees/bibliographic_standards/controlled_vocabularies/genre/alphabetical_list.htm) (Rare Book Genre Form Headings)
