@@ -4,8 +4,7 @@ The deadline for submission requests is **February 27, 2015**.
 
 Please refer to the interactive allocations (coming soon!) to see how many A/V slots your exhibition topic has been alloted. If possible, limit clips to **2 minutes or less.**
 
-Email Sara with your requests. For any non-digital requests (i.e. clips requested from records, tapes, DVDs, etc.), please also 
-send the physical item to Sara so that it may be digitized.
+Email Sara with your requests. For any non-digital requests (i.e. clips requested from records, tapes, DVDs, etc.), please also send the physical item to Sara so that it may be digitized. She will package everything and send it to John Lynch for processing.
 
 ## Television News Archive Clips
 [Search the TV News Archive](http://tvnews.vanderbilt.edu/)
