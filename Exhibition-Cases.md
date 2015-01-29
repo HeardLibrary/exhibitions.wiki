@@ -16,10 +16,12 @@
 
 |Topic |Notes| Case #s|
 |:-------|:-----|-----:|
-|TBA|    |112|
-|TBA|    |115|
-|TBA|    |113, 114|
-|TBA|     |Pedestals 110, 117, 119|
+|Discovering Your World|    |112|
+|That Kodak Moment: Memory-Making (I)|    |115|
+|That Kodak Moment: Memory-Making (II)|    |113, 114|
+|Stereopticon & Stereo Cards|     |Pedestal 110|
+|19th Century YouTube|     |Pedestal 117|
+|Jack Corn and Social Change|     |Pedestal 119|
 
 ### Visualizing Data
 |Topic|Curator|Notes| Case #s|
