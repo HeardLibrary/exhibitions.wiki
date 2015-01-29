@@ -1,1 +1,0 @@
-See VRA Core 4.0 Schema: http://www.loc.gov/standards/vracore/vra.xsd 
