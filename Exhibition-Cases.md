@@ -52,7 +52,7 @@
 |Album as concept|    |4|
 |Digital Revolution|    |5|
 
-### Divinity Library
+### Divinity Library: Vanderbilt Judaica Collection: 70 Years in the Making
 * Curator: `@cylew`
 
 |Topic|Notes| Case #s|
