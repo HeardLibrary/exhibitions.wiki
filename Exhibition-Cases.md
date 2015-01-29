@@ -28,7 +28,7 @@
 |Maps |`@langsdlc`|     |106, 107|
 |Enrico Caruso Postcards|`@MaryAnneC`,`@CarlaBeals`|     |102, 108, or 109|
 |Minecraft Project |`@CliffordAnderson`|     |102, 108, or 109|
-|Astronomy|Carlin S.|     |Pedestals 123, 124|
+|Visualizing Astronomical Data|Carlin S.|     |Pedestals 123, 124|
 
 ### Cops and Robbers
 * Curators: `@kismith`, `@celiaswalker`
