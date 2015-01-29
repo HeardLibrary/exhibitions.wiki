@@ -24,11 +24,11 @@
 ### Visualizing Data
 |Topic|Curator|Notes| Case #s|
 |:-------|:----|:-----|-----:|
-|Letters of Flannery O'Connor|`@suellenstringer-hye`|     |102, 108, or 109|
+|Visualizing Astronomical Data|Carlin S.|     |102|
 |Maps |`@langsdlc`|     |106, 107|
-|Enrico Caruso Postcards|`@MaryAnneC`,`@CarlaBeals`|     |102, 108, or 109|
-|Minecraft Project |`@CliffordAnderson`|     |102, 108, or 109|
-|Visualizing Astronomical Data|Carlin S.|     |Pedestals 123, 124|
+|Enrico Caruso Postcards|`@MaryAnneC`,`@CarlaBeals`|     |108|
+|Letters of Flannery O'Connor|`@suellenstringer-hye`|     |109|
+|Minecraft Project|`@CliffordAnderson`|     |Pedestal 124|
 
 ### Cops and Robbers
 * Curators: `@kismith`, `@celiaswalker`
