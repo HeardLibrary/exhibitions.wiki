@@ -1,4 +1,4 @@
-# File Naming Guidelines
+# Guidelines:
 All digitized images will be given file names at their time of creation. These names follow a specific naming scheme used by the Special Collections and University Archives. The name of each image's corresponding XML file should **exactly** match this name. The difference, of course, will be the file extension (.xml vs. .tif/.jpg).
 
 You may name your files something else while they are on the Exhibits Shared Drive (this may be necessary if you begin writing metadata before your items have been scanned), but the names must be updated to match their corresponding scan prior to committing to Github.
