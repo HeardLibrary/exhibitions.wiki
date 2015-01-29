@@ -46,11 +46,11 @@
 
 |Topic|Notes| Case #s|
 |:-------|:-----|-----:|
-|History of Recorded Sound|    |1|
-|History of Recorded Sound|    |2|
-|History of Recorded Sound|    |3|
-|History of Recorded Sound|    |4|
-|History of Recorded Sound|    |5|
+|Early History of Recorded Sound|    |1|
+|Tape & Transition to Stereo|    |2|
+|Cover art|    |3|
+|Album as concept|    |4|
+|Digital Revolution|    |5|
 
 ### Divinity Library
 * Curator: `@cylew`
@@ -64,7 +64,7 @@
 |70th Anniversary of the Judaica Collection|     |5|
 |70th Anniversary of the Judaica Collection|     |6|
 
-### Peabody Library
+### Peabody Library: Messages about Race and Gender in Children's Literature
 * Curator: `@KatherineCostin`
 
 |Topic|Notes| Case #s|
