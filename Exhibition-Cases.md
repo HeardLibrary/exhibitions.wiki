@@ -26,7 +26,7 @@
 ### Visualizing Data
 |Topic|Curator|Notes| Case #s|
 |:-------|:----|:-----|-----:|
-|Visualizing Astronomical Data|Carlin S.|     |102|
+|Visualizing Astronomical Data|`@sappenc`|     |102|
 |Maps |`@langsdlc`|     |106, 107|
 |Enrico Caruso Postcards|`@MaryAnneC`,`@CarlaBeals`|     |108|
 |Letters of Flannery O'Connor|`@suellenstringer-hye`|     |109|
