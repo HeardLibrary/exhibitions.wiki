@@ -11,6 +11,7 @@ Email Sara with your requests. For any non-digital requests (i.e. clips requeste
 
 NOTES: 
 * DO NOT request clips from NBC; our rights agreement does not allow the use of NBC clips for exhibition. 
+* Curators are expected to do research on copyright and licensing/permissions for each clip they request. More details about that will follow in the templates below.
 * Curators must be connected to the internet (not wireless) from Vanderbilt University Central Library in order to view clips from the TV News Archive.
 
 #### Template:
@@ -30,6 +31,8 @@ NOTES:
   * End Time (time you want the clip to end at)
   * Desired end-text (last words spoken before the clip should be ended, or description of when to stop the clip if no words)
   * Total length of desired clip
+* **Rights:**
+  * Note: _Please list the person/corporate body holding copyright (if known). If not known, try to look into this and provide a contact person/address where we can request permissions later in the semester. Thanks!_
 
 #### Example:
 * **Create a title:** Advent of DNA Profiling
@@ -52,6 +55,7 @@ potential uses.
   * End Time: 03:49
   * Desired end-text: "...Mark Potter, ABC News, Valhalla, New York"
   * Total Clip Length: 3:42
+* **Rights:** ABC News
 
 ## Other Video or Audio Content
 #### Template:
@@ -73,6 +77,8 @@ potential uses.
   * End Time (time you want the clip to end at)
   * Desired end-text (last words spoken before the clip should be ended, or description of when to stop the clip if no words)
   * Total length of desired clip
+* **Rights:** 
+  * Note: _Research into copyright for each item is expected prior to submitting metadata. Please do due diligence on finding a license for your item. If in the public domain, let us know where you found this information/why you think this (use text box provided). If copyrighted, or the status is unknown, try to locate a contact person/address and provide this in addition to the reason why you think this item is copyrighted (i.e. what research led you to this?). Celia will follow-up with all copyright statements and request licenses for use in the exhibition_
   
 #### Example:
 
@@ -95,3 +101,9 @@ for black college students in Nashville, to prepare them to take part in civil d
   *	End Time: 25:41
   *	Desired end-text: “We determined that we would begin with sit-ins”
   *	Total clip length: 01:51
+* **Rights:** 
+  * Copyright status unknown. Published by Veterans of Hope Project, http://www.veteransofhope.org/. Their contact info (from the website)
+    * The Veterans of Hope Project, 2201 South University Boulevard, Denver, Coloardo 80210
+    * (303) 765-3194 (tel)
+    * (303) 744-2903 (fax) 
+    * vohproject@iliff.edu
