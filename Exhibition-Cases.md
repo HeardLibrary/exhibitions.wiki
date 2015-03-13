@@ -1,4 +1,4 @@
-### Special Collections
+### 50th Anniversary of Vanderbilt Special Collections
 * Curators: `@kismith`, `@celiaswalker`
 
 |Topic|Notes|Case #s|
@@ -32,7 +32,7 @@
 |Letters of Flannery O'Connor|`@suellenstringer-hye`|     |109|
 |Minecraft Project|`@CliffordAnderson`|     |Pedestal 124|
 
-### Cops and Robbers
+### Crime in the Archives
 * Curators: `@kismith`, `@celiaswalker`
 
 |Topic|Notes| Case #s|
@@ -43,7 +43,7 @@
 |Making Money from Murder|     |Pedestal 126|
 |Assassins|     |Pedestal near elevator|
 
-### Ingram Hall
+### Ingram Hall: History of Recorded Sound
 * Curators: `@smanus`, `@schaubja`
 
 |Topic|Notes| Case #s|
