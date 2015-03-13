@@ -38,9 +38,9 @@
 |Topic|Notes| Case #s|
 |:-------|:-----|-----:|
 |Crooks/Robbers|     |Pedestal 096|
-|Cops|     |Pedestal 120|
+|Leopold and Loeb|     |Pedestal 120|
 |The Crime of the Century|     |Pedestal 121|
-|Making $$$ From Crime|     |Pedestal 126|
+|Making Money from Murder|     |Pedestal 126|
 |Assassins|     |Pedestal near elevator|
 
 ### Ingram Hall
@@ -59,12 +59,18 @@
 
 |Topic|Notes| Case #s|
 |:-------|:-----|-----:|
-|70th Anniversary of the Judaica Collection|     |1|
-|70th Anniversary of the Judaica Collection|     |2|
-|70th Anniversary of the Judaica Collection|     |3|
-|70th Anniversary of the Judaica Collection|     |4|
-|70th Anniversary of the Judaica Collection|     |5|
-|70th Anniversary of the Judaica Collection|     |6|
+|Rosenzweig|     |1|
+|Star of Redemption|     |2|
+|Buber|     |3|
+|Glatzer|     |4|
+|Kuhlman|     |5|
+|Elbogen|     |6|
+|Teitlebaum|     |7|
+|Loventhal|     |8|
+|Goodhart|     |9|
+|Eskind and Silberman|     |10|
+|Zimmerman|     |11|
+|Jewels of the Judaica Collection|     |12|
 
 ### Peabody Library: Messages about Race and Gender in Children's Literature
 * Curator: `@KatherineCostin`
@@ -73,3 +79,12 @@
 |:-------|:-----|-----:|
 |TBA|     |1|
 |TBA|     |2|
+
+### 1941-Era Cases: Topic TBA
+* Curators: `@kismith`, `@celiaswalker`
+
+|Topic|Notes| Case #s|
+|:-------|:-----|-----:|
+|TBA|     |1|
+|TBA|     |2|
+|TBA|     |3|
