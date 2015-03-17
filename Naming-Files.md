@@ -25,6 +25,16 @@ If you have requested multiple scans from a single book, append an alphabetical 
 * Example: ToKillAMockingbird-Lee-1960-B
 
 
+### Processed Photo Collections
 
+Currently Processed photo collections in the photograph database will retain the current file naming system
+* PA. series. sub-series. sequence #
+  * Ex. PA.FAS.FACU.001:  Vanderbilt Photographic Archives. Faculty and Staff. Faculty. image 001
+* George Peabody Photograph Collection:   PC. + same as above
+  * Ex. PC.FAS.FACU.001
+* Photograph from Manuscript Collection:  SC.MSS. collection #. sequence #
+  * Ex. SC.MSS.0123.001
 
+### Other/Unique Situations
+* We'll come up with solutions as they occur.
 
