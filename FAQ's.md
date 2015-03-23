@@ -1,6 +1,9 @@
 #Frequently Asked Questions on Creating Metadata
 
-For process-oriented and local Vanderbilt cataloging decisions for the exhibitions program, please see the following. Send any other questions our way so that they may be added for the benefit of future curators. _FAQ's about VRA Core 4.0 at large can be found on the Visual Resources Association [website](http://core.vraweb.org/vracore_faq.html)_. 
+These FAQs address process-oriented and local metadata decisions for the Vanderbilt exhibitions program. List is subject to change (& growth!). 
+* _FAQ's about VRA Core 4.0 at large can be found on the Visual Resources Association [website](http://core.vraweb.org/vracore_faq.html)_. 
+
+
 
 1. **Question**: If I don't know the agent who created a given item, is there an authorized heading for "unknown" or "anonymous" that I should be using?
   * **Answer**: No, nothing unknown should ever be authorized. Just leave the field blank if an agent(s) cannot be determined. The agent element, like many VRA fields, is required only if applicable.
