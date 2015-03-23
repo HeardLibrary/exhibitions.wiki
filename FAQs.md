@@ -11,13 +11,13 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
   * **Answer**: Yes, these count toward the limit.
 4. **Question**: If I have multiple agents listed on a given item, how do I enter those into the CSS form in Oxygen? Only one agent field displays when I open it.
   * **Answer**: Switch from the "author" view in oXygen to the "text" view, which will display the XML. Within a given element (i.e. "AgentSet"), copy the sub-element you need more instances of, and paste it any number of times beneath its first occurrence. 
-  * Example: copy the `<date>` element within `<dateSet>` and paste a second instance directly beneath it:
+  * Example: You recorded the date your item was created, but there's also a publication date listed. To add it, copy the `<date>` element within `<dateSet>` and paste a second instance directly beneath it. Then edit it to match the publication information on your item:
     * `<dateSet>`
-      * `<date type="creation">`
+      * `<date type="creation">`   (creation date)
         * `<earliestDate>1905</earliestDate>`
         * `<latestDate>1907</latestDate>`
       * `</date>`
-      * `<date type="publication">`
+      * `<date type="publication">`   (publication date)
         * `<earliestDate>1907</earliestDate>`
         * `<latestDate>1907</latestDate>`
       * `</date>`
