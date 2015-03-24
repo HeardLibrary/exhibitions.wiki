@@ -9,7 +9,7 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
   * **Answer**: The exhibitions program prefers Library of Congress vocabularies as a first choice (i.e. LCNAF, LCSH). So check these first and stop there if what you are looking for is found. It is okay to use other vocabularies though, as long as you name the vocabulary and refid of the heading you opt to use.
 3. **Question**: Do special characters or spaces count toward the 500 character limit on descriptions?
   * **Answer**: Yes, these count toward the limit.
-4. **Question**: If I have multiple agents listed on a given item, how do I enter those into the CSS form in Oxygen? Only one agent field displays when I open it.
+4. **Question**: If I have multiple agents listed on a given item, how do I enter those into the CSS form in oXygen? Only one agent field displays when I open it.
   * **Answer**: Switch from the "author" view in oXygen to the "text" view, which will display the XML. Within a given element (i.e. "AgentSet"), copy the sub-element you need more instances of, and paste it any number of times beneath its first occurrence. 
   * Example: You recorded the date your item was created, but there's also a publication date listed. To add it, copy the `<date>` element within `<dateSet>` and paste a second instance directly beneath it. Then edit it to match the publication information on your item:
     * `<dateSet>`
