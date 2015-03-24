@@ -3,6 +3,7 @@
 These FAQs address process-oriented and local metadata decisions for the Vanderbilt exhibitions program. List is subject to change (& growth!). 
 * _FAQ's about VRA Core 4.0 at large can be found on the Visual Resources Association [website](http://core.vraweb.org/vracore_faq.html)_. 
 
+### Metadata Questions:
 1. **Question**: If I don't know the agent who created a given item, is there an authorized heading for "unknown" or "anonymous" that I should be using?
   * **Answer**: No, nothing unknown should ever be authorized. Just leave the field blank if an agent(s) cannot be determined. The agent element, like many VRA fields, is required only if applicable.
 2. **Question**: Is there a preferred hierarchy for controlled vocabularies? Should I check LCSH before VIAF or ULAN, for instance? 
@@ -34,9 +35,18 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
     * Items loaned from external repositories/donors will be handled differently - email someone on the exhibits team directly about loaned items.
 9. **Question**: I have an item made by a pretty well known individual or company, but am unable to find them in a controlled vocabulary. What do I do next?
   * **Answer**: If you are pretty sure they have written or contributed to other published materials, email Sara to get help trying to find an authorized name. Note that it is possible that no authorized name yet exists for a given person/family/corporate body. If we have multiple items by this entity, we may opt to create an authority record for them while editing your metadata. Sometimes though, names are of local significance only, and it may be the better choice to use them locally only, without establishing a nationally authorized heading (if we go this route, there will be no vocab/refID needed).
-10. **Question**: The oXygen form isn't working for me - I get an error when I open the "template.xml" document in oXygen and switch to the Author view. What's wrong?
-  * **Answer**: You probably aren't using the most updated version of the "template.xml" document. Make sure to sync your Github desktop client so that it is up to date with what's on the web (always sync, sync, sync!). Then make sure you navigate to your desktop Github folder and open the document from there _every time_. As soon as the document opens in oXygen, click "save as," rename it, and move it to your working directory so that you don't override the template for other curators. If the Author view still doesn't work, let Sara know. Thanks!
-11. **Question**: I can't find refIDs for genre/format terms from the Rare Book and Manuscript Section Genre Thesaurus (RBGENR).
+10. **Question**: I can't find refIDs for genre/format terms from the Rare Book and Manuscript Section Genre Thesaurus (RBGENR).
   * **Answer**: Correct. There are no refIDs established for terms from RBGENR. Do not worry about including a refID in your XML for these terms.
-12. **Question**: I'm planning to use an item from another library than special collections in my exhibit, but can't find their authority record to use in the `<location>` element. What name should I use?
+11. **Question**: I'm planning to use an item from another library than special collections in my exhibit, but can't find their authority record to use in the `<location>` element. What name should I use?
   * **Answer**: [Please see here](https://github.com/HeardLibrary/exhibitions/wiki/Vanderbilt-Libraries-and-Affiliates) for the correct form of names. If you have an item from another entity not listed in the table, contact Sara to have it added.
+
+### Technical Questions:
+12. **Question**: The oXygen form isn't working for me - I get an error when I open the "template.xml" document in oXygen and switch to the Author view. What's wrong?
+  * **Answer**: You probably aren't using the most updated version of the "template.xml" document. Make sure to sync your Github desktop client so that it is up to date with what's on the web (always sync, sync, sync!). Then make sure you navigate to your desktop Github folder and open the document from there _every time_. As soon as the document opens in oXygen, click "save as," rename it, and move it to your working directory so that you don't override the template for other curators. If the Author view still doesn't work, let Sara know. Thanks!
+13. **Question**: How do I access the digital exhibits drive on my computer?
+  * **Answer**: On your desktop there should be a "MapNetDrive" icon. Double click this and it should bring up a new window. Scroll down in the window to find "Digital Exhibits" (it should be the 4th from the bottom). Then: 
+    * Copy the drive path beginning with "//"
+    * Scroll back up to the top. Select an alphabetical letter to map this drive to on your desktop (DO NOT choose a letter that you already have a drive for, e.g. the "G" drive).
+    * Click "map drive"
+    * Paste the drive path into the pop-up that appears and click "Ok"
+    * Check your computer to make sure the Digital Exhibits drive now appears
