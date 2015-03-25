@@ -45,6 +45,8 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
     * [Digital reproduction of [_work title_]--view of verso]
     * [Digital reproduction of [_work title_]--Page 34]
     * [Digital reproduction of [_work title_]--detail of signature]
+13. **Question**: I see the option to use a "local" vocabulary - can I see this somewhere, or is this a vocabulary we have at Vanderbilt that I can consult? Where is it?
+  * **Answer**: Until we have a fully fledged content management system (CMS) at Vanderbilt, there is no way to locally authorize terms that we elect to establish in-house. So, no, there is no vocabulary that you can consult for local terms (though that would be great). The intention of the "local" option is to offer a workaround for unauthorized terms to be used and semi-controlled in your records, even though they don't have an authorized heading in a national vocabulary. Use "local" if you searched for a given entity/term, could not find it, but still need to use it in a metadata record in any given field. "Local" could be used for several VRA elements: location, subject, agent, worktype, and probably others too. 
 
 ### Technical Questions:
 1. **Question**: The oXygen form isn't working for me - I get an error when I open the "template.xml" document in oXygen and switch to the Author view. What's wrong?
