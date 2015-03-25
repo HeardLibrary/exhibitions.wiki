@@ -6,7 +6,7 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
 ### Metadata Questions:
 1. **Question**: If I don't know the agent who created a given item, is there an authorized heading for "unknown" or "anonymous" that I should be using?
   * **Answer**: No, nothing unknown should ever be authorized. Just leave the field blank if an agent(s) cannot be determined. The agent element, like many VRA fields, is required only if applicable.
-2. **Question**: Is there a preferred hierarchy for controlled vocabularies? Should I check LCSH before VIAF or ULAN, for instance? 
+2. **Question**: Is there a preferred hierarchy for controlled vocabularies? Should I check LCSH before VIAF, for instance? 
   * **Answer**: The exhibitions program prefers Library of Congress vocabularies as a first choice (i.e. LCNAF, LCSH). So check these first and stop there if what you are looking for is found. It is okay to use other vocabularies though, as long as you name the vocabulary and refID of the heading you opt to use.
 3. **Question**: Do special characters or spaces count toward the 500 character limit on descriptions?
   * **Answer**: Yes, these count toward the limit.
