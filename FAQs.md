@@ -39,11 +39,17 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
   * **Answer**: Correct. There are no refIDs established for terms from RBGENR. Do not worry about including a refID in your XML for these terms.
 11. **Question**: I'm planning to use an item from another library than special collections in my exhibit, but can't find their authority record to use in the `<location>` element. What name should I use?
   * **Answer**: [Please see here](https://github.com/HeardLibrary/exhibitions/wiki/Vanderbilt-Libraries-and-Affiliates) for the correct form of names. If you have an item from another entity not listed in the table, contact Sara to have it added.
+12. **Question**: What do I use as the title in image records?
+  * **Answer**: Use "Digital reproduction of [insert work title]." Of course, because this is a devised title, please put it in square brackets. If you have multiple images corresponding to a single work (e.g. front and back), added description will need to be tacked on, because no two images can have the same title. Please follow these examples as a guide:
+    * [Digital reproduction of [_work title_]--view of recto]
+    * [Digital reproduction of [_work title_]--view of verso]
+    * [Digital reproduction of [_work title_]--Page 34]
+    * [Digital reproduction of [_work title_]--detail of signature]
 
 ### Technical Questions:
-12. **Question**: The oXygen form isn't working for me - I get an error when I open the "template.xml" document in oXygen and switch to the Author view. What's wrong?
+1. **Question**: The oXygen form isn't working for me - I get an error when I open the "template.xml" document in oXygen and switch to the Author view. What's wrong?
   * **Answer**: You probably aren't using the most updated version of the "template.xml" document. Make sure to sync your Github desktop client so that it is up to date with what's on the web (always sync, sync, sync!). Then make sure you navigate to your desktop Github folder and open the document from there _every time_. As soon as the document opens in oXygen, click "save as," rename it, and move it to your working directory so that you don't override the template for other curators. If the Author view still doesn't work, let Sara know. Thanks!
-13. **Question**: How do I access the digital exhibits drive on my computer?
+2. **Question**: How do I access the digital exhibits drive on my computer?
   * **Answer**: On your desktop there should be a "MapNetDrive" icon. Double click this and it should bring up a new window. Scroll down in the window to find "Digital Exhibits" (it should be the 4th from the bottom). Then: 
     * Copy the drive path beginning with "//"
     * Scroll back up to the top. Select an alphabetical letter to map this drive to on your desktop (DO NOT choose a letter that you already have a drive for, e.g. the "G" drive).
