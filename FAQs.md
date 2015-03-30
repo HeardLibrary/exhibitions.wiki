@@ -47,11 +47,13 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
     * [Digital reproduction of [_work title_]--detail of signature]
 13. **Question**: I see the option to use a "local" vocabulary - can I see this somewhere, or is this a vocabulary we have at Vanderbilt that I can consult? Where is it?
   * **Answer**: Until we have a fully fledged content management system (CMS) at Vanderbilt, there is no way to locally authorize terms that we elect to establish in-house. So, no, there is no vocabulary that you can consult for local terms (though that would be great). The intention of the "local" option is to offer a workaround for unauthorized terms to be used and semi-controlled in your records, even though they don't have an authorized heading in a national vocabulary. Use "local" if you searched for a given entity/term, could not find it, but still need to use it in a metadata record in any given field. "Local" could be used for several VRA elements: location, subject, agent, worktype, and probably others too. 
+14. **Question**: What do I put as the `<latestDate>` element for a given agent if they are still alive?
+  * **Answer**: Use the value _present_ in the subelement `<latestDate>` for agents still living, according to the [VRA Core 4.0 Schema](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf) (see page 3).
 
 ### Technical Questions:
-14. **Question**: The oXygen form isn't working for me - I get an error when I open the "template.xml" document in oXygen and switch to the Author view. What's wrong?
+1. **Question**: The oXygen form isn't working for me - I get an error when I open the "template.xml" document in oXygen and switch to the Author view. What's wrong?
   * **Answer**: You probably aren't using the most updated version of the "template.xml" document. Make sure to sync your Github desktop client so that it is up to date with what's on the web (always sync, sync, sync!). Then make sure you navigate to your desktop Github folder and open the document from there _every time_. As soon as the document opens in oXygen, click "save as," rename it, and move it to your working directory so that you don't override the template for other curators. If the Author view still doesn't work, let Sara know. Thanks!
-15. **Question**: How do I access the digital exhibits drive on my computer?
+2. **Question**: How do I access the digital exhibits drive on my computer?
   * **Answer**: On your desktop there should be a "MapNetDrive" icon. Double click this and it should bring up a new window. Scroll down in the window to find "Digital Exhibits" (it should be the 4th from the bottom). Then: 
     * Copy the drive path beginning with "//"
     * Scroll back up to the top. Select an alphabetical letter to map this drive to on your desktop (DO NOT choose a letter that you already have a drive for, e.g. the "G" drive).
