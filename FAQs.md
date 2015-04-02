@@ -40,11 +40,11 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
 11. **Question**: I'm planning to use an item from another library than special collections in my exhibit, but can't find their authority record to use in the `<location>` element. What name should I use?
   * **Answer**: [Please see here](https://github.com/HeardLibrary/exhibitions/wiki/Vanderbilt-Libraries-and-Affiliates) for the correct form of names. If you have an item from another entity not listed in the table, contact Sara to have it added.
 12. **Question**: What do I use as the title in image records?
-  * **Answer**: Use "Digital reproduction of [insert work title]." Of course, because this is a devised title, please put it in square brackets. If you have multiple images corresponding to a single work (e.g. front and back), added description will need to be tacked on, because no two images can have the same title. Please follow these examples as a guide:
-    * [Digital reproduction of [_work title_]--view of recto]
-    * [Digital reproduction of [_work title_]--view of verso]
-    * [Digital reproduction of [_work title_]--Page 34]
-    * [Digital reproduction of [_work title_]--detail of signature]
+  * **Answer**: Use: [Digital reproduction of _-insert work title-_]." Of course, because this is a devised title, please put it in square brackets. If you have multiple images corresponding to a single work (e.g. front and back), added description will need to be tacked on, because no two images can have the same title. Please follow these examples as a guide:
+    * [Digital reproduction of _work title_--view of recto]
+    * [Digital reproduction of _work title_--view of verso]
+    * [Digital reproduction of _work title_--Page 34]
+    * [Digital reproduction of _work title_--detail of signature]
 13. **Question**: I see the option to use a "local" vocabulary - can I see this somewhere, or is this a vocabulary we have at Vanderbilt that I can consult? Where is it?
   * **Answer**: Until we have a fully fledged content management system (CMS) at Vanderbilt, there is no way to locally authorize terms that we elect to establish in-house. So, no, there is no vocabulary that you can consult for local terms (though that would be great). The intention of the "local" option is to offer a workaround for unauthorized terms to be used and semi-controlled in your records, even though they don't have an authorized heading in a national vocabulary. Use "local" if you searched for a given entity/term, could not find it, but still need to use it in a metadata record in any given field. "Local" could be used for several VRA elements: location, subject, agent, worktype, and probably others too. 
 14. **Question**: What do I put as the `<latestDate>` element for a given agent if they are still alive?
