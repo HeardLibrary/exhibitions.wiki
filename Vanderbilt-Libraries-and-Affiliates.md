@@ -10,3 +10,4 @@ Use the following names for institutions, libraries, or affiliates of Vanderbilt
 |Vanderbilt University Special Collections|local||Use for non-archival items/materials from special collections.|
 |Vanderbilt University Photographic Archives|local||Use for digital surrogates and born digital materials held by special collections/university archives (including scans of archival assets).|
 |Walker Management Library|local||Use for items from the Management Library.|
+|Vanderbilt Divinity Library|local|Use for items from the Divinity Library.|
