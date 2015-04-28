@@ -11,5 +11,6 @@ Use the following names for institutions, libraries, or affiliates of Vanderbilt
 |Vanderbilt University Photographic Archives|local||Use for digital surrogates and born digital materials held by special collections/university archives (including scans of archival assets).|
 |Walker Management Library|local||Use for items from the Management Library.|
 |Vanderbilt Divinity Library|local||Use for items from the Divinity Library.|
+|Sarah Shannon Stevenson Science &amp; Engineering Library|local||Use for items from the Science and Engineering Library|
 |W.T. Bandy Center for Baudelaire Studies|LCNAF|n 80042428|Use for items from the Bandy Center.|
 |Arthur J. Dyer Observatory|LCNAF|nr 95028464|Use for items from the Dyer Observatory.|
