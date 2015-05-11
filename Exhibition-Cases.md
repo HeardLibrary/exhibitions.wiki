@@ -72,7 +72,7 @@
 |Zimmerman|     |11|
 |Jewels of the Judaica Collection|     |12|
 
-### Peabody Library: Messages about Race and Gender in Children's Literature
+### Peabody Library: Culture in Children's Literature
 * Curator: `@KatherineCostin`
 
 |Topic|Notes| Case #s|
