@@ -77,14 +77,14 @@
 
 |Topic|Notes| Case #s|
 |:-------|:-----|-----:|
-|TBA|     |1|
-|TBA|     |2|
+|Stories Based in Tradition|     |1|
+|Evolution to Multicultural Children's Literature|     |2|
 
-### 1941-Era Cases: Topic TBA
+### 1941-Era Cases: Picturing Our World
 * Curators: `@kismith`, `@celiaswalker`
 
 |Topic|Notes| Case #s|
 |:-------|:-----|-----:|
-|TBA|     |1|
-|TBA|     |2|
-|TBA|     |3|
+|Visual Systems of Organization|     |1|
+|Visualizing Our World|     |2|
+|Navigation and Documentation|     |3|
