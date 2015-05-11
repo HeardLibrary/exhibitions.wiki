@@ -9,6 +9,8 @@
 
 ### Overall Case Descriptions 
 
-* A single 50 word description for each physical exhibit case will also be required. These descriptions will stand in for the entire story being told in the case.
+* A single description for each physical exhibit case will also be required. These descriptions will stand in for the entire story being told in the case.
+  * Pedestals: 50 words
+  * Inset cases: 50-100 words
 * All of the above rules for item descriptions (except for length) also apply to case descriptions.
 
