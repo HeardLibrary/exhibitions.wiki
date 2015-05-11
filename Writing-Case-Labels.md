@@ -24,7 +24,7 @@ Since the silent era, crime films have been shaped by public opinion toward the 
 4. [Compulsion Movie Poster]. (Place of publication not identified: Twentieth Century-Fox Film Corporation. 1959). Sevier Collection, Vanderbilt University Special Collections
 5. Meyer Levin. _Compulsion_. (New York, NY: Pocket Books, Inc. 1958). James G. Stahlman Historical Collection, Vanderbilt University Special Collections
 
-##### Interactive Selections(9):
+##### Interactive Selections (9):
 * MS0412-Bonnie-Clyde-movie_photo.xml
 * MS0412-Bonnie-Clyde-novelty_money.xml
 * Compulsion-M_Levin-1956-cover.xml
