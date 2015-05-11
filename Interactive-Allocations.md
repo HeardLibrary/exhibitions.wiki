@@ -34,7 +34,7 @@
   * 1941-era cases (3-4)
 
 ### Gallery 2B (Still-image Display)
-* Category 1: Crime (30)
+* Category 1: Crime (30) : IS 5 OVER THE LIMIT. PLEASE REDUCE.
   * Making Money (9)
   * Crime of the Century (7)
   * Leopold and Loeb (5)
