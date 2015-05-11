@@ -62,3 +62,5 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
     * Check your computer to make sure the Digital Exhibits drive now appears
 3. **Question**: Can I have some digital images merged together digitally to form a single image?
   * **Answer**: It depends. If the images originate from the same work, then yes, it's okay for them to be merged. However, if they originate from separate works, then no - it is murky for users (and for us!) to try and fit all the metadata and descriptions for two non-alike items into our interactive touchscreens, online exhibits, and to express in general in a database for our patrons. Our apologies for any inconvenience.
+4. **Question**: Can I check out the items that will be in my case to a Patron ID, so that the item will display in the catalog that it is on exhibit? 
+  * **Answer**: Yes! There is a specific patron ID for exhibits. Please email Sara to get the ID, or search for it within Acorn.
