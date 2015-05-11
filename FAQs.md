@@ -60,3 +60,5 @@ These FAQs address process-oriented and local metadata decisions for the Vanderb
     * Click "map drive"
     * Paste the drive path into the pop-up that appears and click "Ok"
     * Check your computer to make sure the Digital Exhibits drive now appears
+3. **Question**: Can I have some digital images merged together digitally to form a single image?
+  * **Answer**: It depends. If the images originate from the same work, then yes, it's okay for them to be merged. However, if they originate from separate works, then no - it is murky for users (and for us!) to try and fit all the metadata and descriptions for two non-alike items into our interactive touchscreens, online exhibits, and to express in general in a database for our patrons. Our apologies for any inconvenience.
