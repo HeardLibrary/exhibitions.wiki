@@ -13,7 +13,7 @@ Curators will need to compose draft case labels for each of their cases. Each ca
 
 For purposes of brevity in the exhibition cases, we include a very minimal amount of information in the label citations. This allows the description to take precedence, putting the objects into context and hopefully creating meaning rather than bogging down visitors with long references. See [The Punctuation Guide](http://www.thepunctuationguide.com/titles-of-works.html) for help deciding whether to put your title(s) in italics, quotations, or to leave them formatted in regular type Thanks!
 
-We include: creating agent, title, other agents (i.e. illustrator, publishers), date, work type (if not already named or assumed by title), and location (repository name, collection name from refid). Keep in mind:
+We include: creating agent, title, other agents (i.e. illustrator, publishers), date, work type (if not already named in or given away by the title), and location (repository name, collection name from refid). Keep in mind:
 * Worktype should be entered in the singular (not plural) form
 * For unknown or approximate dates, add the term "circa."
 * Please check with Special Collections or consult [this list of official names of manuscript collections](http://www.library.vanderbilt.edu/special-collections/alphabeticallist.php) when entering in collection names
