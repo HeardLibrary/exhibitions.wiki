@@ -11,6 +11,26 @@ Curators will need to compose draft case labels for each of their cases. Each ca
 
 # Citation Formatting:
 
+For purposes of brevity in the exhibition cases, we include a very minimal amount of information in the label citations. This allows the description to take precedence, putting the objects into context and hopefully creating meaning rather than bogging down visitors with long references. See [The Punctuation Guide](http://www.thepunctuationguide.com/titles-of-works.html) for help deciding whether to put your title(s) in italics, quotations, or to leave them formatted in regular type Thanks!
+
+We include: creating agent, title, other agents (i.e. illustrator, publishers), date, work type (if not already named or assumed by title), and location (repository name, collection name from refid). Keep in mind:
+* Worktype should be entered in the singular (not plural) form
+* For unknown or approximate dates, add the term "circa."
+* Please check with Special Collections or consult [this list of official names of manuscript collections](http://www.library.vanderbilt.edu/special-collections/alphabeticallist.php) when entering in collection names
+
+#### Templates
+
+(These change depending on item type. those listed below are obviously not exhaustive, but use these and the examples below to get you started. email with any questions):
+
+* Book:
+  * Author. _Title of book_. (City/State of publication: Publisher name. Date of publication). Collection name, Repository
+* Photograph:
+  * Creating agent(s) if known. "Title of image." Date. worktype. Collection name, Repository.
+* Newspaper:
+  * Author agent(s). “Article Title.” _Newspaper Name_. (City of Publication. Date of publication). worktype. Collection name, Repository name.
+* Object:
+  * Creating agent(s) if known. Title of object (or devised title in brackets). Date. worktype. Collection name, Repository name. 
+
 
 # Example: 
 ## Killer Collections
