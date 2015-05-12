@@ -1,6 +1,6 @@
 # Instructions:
 
-Curators will need to compose draft case labels for each of their cases. Each case will need the following:
+Curators will need to compose draft case labels for each of their cases. They can be created in markdown files under your case topic in the metadata folder of this repository. Each case will need the following:
 
 1. A title (10 words or less)
 2. An overall description for the case (Pedestals: 50 words. Inset cases: 50-100 words)
