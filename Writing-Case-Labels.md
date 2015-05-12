@@ -16,6 +16,7 @@ For purposes of brevity in the exhibition cases, we include a very minimal amoun
 We include: creating agent, title, other agents (i.e. illustrator, publishers), date, work type (if not already named in or given away by the title), and location (repository name, collection name from refid). Keep in mind:
 * Worktype should be entered in the singular (not plural) form
 * For unknown or approximate dates, add the term "circa."
+* Devised titles should be put in square brackets.
 * Please check with Special Collections or consult [this list of official names of manuscript collections](http://www.library.vanderbilt.edu/special-collections/alphabeticallist.php) when entering in collection names
 
 #### Templates
@@ -38,11 +39,11 @@ We include: creating agent, title, other agents (i.e. illustrator, publishers), 
 
 Since the silent era, crime films have been shaped by public opinion toward the law. In 1959’s Compulsion, based on the 1924 Leopold and Loeb trial, unremorseful criminals are saved through the power of the law. In contrast, the 1967 Bonnie and Clyde emphasized the couple’s romance to appeal to audiences interested in social statements rather than punishment. 
 
-1. Warner Bros.-Seven Arts. "Bonnie and Clyde." 1967. film still. James G. Stahlman Autograph Collection, Vanderbilt University Special Collections 
-2. American Art Classics. [Bonnie & Clyde $1000 Novelty Bill]. circa 1940-1970. novelty money. James G. Stahlman Autograph Collection, Vanderbilt University Special Collections
+1. Warner Bros.-Seven Arts. "Bonnie and Clyde." 1967. film still. James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections 
+2. American Art Classics. [Bonnie & Clyde $1000 Novelty Bill]. circa 1940-1970. novelty money. James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections
 3. Murray Hill Radio Theatre. _More of the Shadow Starring Orson Wells_. (New York: Murray Hill Records. 1979). long-playing record. Vanderbilt University Special Collections
-4. [Compulsion Movie Poster]. (Twentieth Century-Fox Film Corporation. 1959). Sevier Collection, Vanderbilt University Special Collections
-5. Meyer Levin. _Compulsion_. (New York, NY: Pocket Books, Inc. 1958). James G. Stahlman Historical Collection, Vanderbilt University Special Collections
+4. Twentieth Century-Fox Film Corporation. [Compulsion Movie Poster]. 1959. Sevier Collection, Vanderbilt University Special Collections
+5. Meyer Levin. _Compulsion_. (New York, NY: Pocket Books, Inc. 1958). James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections
 
 ##### Interactive Selections (9):
 * MS0412-Bonnie-Clyde-movie_photo.xml
@@ -59,12 +60,12 @@ Since the silent era, crime films have been shaped by public opinion toward the 
 
 The trial of Richard Bruno Hauptmann for the 1932 kidnapping of Charles and Anne Lindbergh’s son was covered by journalists around the world. “The Crime of the Century” raised concerns about the growth of organized crime, fueled in large part by sensationalized tabloid accounts and photographs. 
 
-1. Malcolm &amp; Hayes, New York. _Breakfast in Honor of Captain Charles A. Lindbergh on the Presentation of the Raymond Orteig $5,000 Dollar Prize, New York to Paris Non-stop Flight, Friday, June 17, 1927_. program. James G. Stahlman Autograph Collection, Vanderbilt University Special Collections
-2. Henry A. Becker, Franklin Mint. The Charles Lindbergh Flight (26th Commemorative). circa 1964-68. commemorative medal. James G. Stahlman Autograph Collection, Vanderbilt University Special Collections. 
-3. [Pilot Charles Lindbergh Poses Alongside His Famous Plane 'The Spirit of St. Louis']. _Daily News (New York)_. circa 1927. photograph. James G. Stahlman Autograph Collection, Vanderbilt University Special Collections
-4. “How Kidnapers (sic) Got Lindy Baby.” March 8, 1932. photograph. James G. Stahlman Autograph Collection, Vanderbilt University Special Collections
-5. Henry A. Scheafer. [Montage of Three Photographs of Bruno Richard Hauptmann on Trial]. Acme Newspictures, Inc. 1934. James G. Stahlman Autograph Collection, Vanderbilt University Special Collections 
-6. “Traced to Lindy Home: Link Hauptmann to Kidnap Ladder.” _New York Journal, Extra Edition_. September 22, 1934. James G. Stahlman Autograph Collection, Vanderbilt University Special Collections
+1. Malcolm &amp; Hayes, New York. _Breakfast in Honor of Captain Charles A. Lindbergh on the Presentation of the Raymond Orteig $5,000 Dollar Prize, New York to Paris Non-stop Flight, Friday, June 17, 1927_. program. James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections
+2. Henry A. Becker, Franklin Mint. The Charles Lindbergh Flight (26th Commemorative). circa 1964-68. commemorative medal. James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections. 
+3. [Pilot Charles Lindbergh Poses Alongside His Famous Plane 'The Spirit of St. Louis']. _Daily News (New York)_. circa 1927. photograph. James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections
+4. “How Kidnapers (sic) Got Lindy Baby.” March 8, 1932. photograph. James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections
+5. Henry A. Scheafer. [Montage of Three Photographs of Bruno Richard Hauptmann on Trial]. Acme Newspictures, Inc. 1934. James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections 
+6. “Traced to Lindy Home: Link Hauptmann to Kidnap Ladder.” _New York Journal, Extra Edition_. September 22, 1934. James G. Stahlman Historical Autograph Collection, Vanderbilt University Special Collections
 
 ##### Interactive Selections (7):
 * MS0412-C-Lindbergh-Honor_program_cover-June_17_1927.xml
