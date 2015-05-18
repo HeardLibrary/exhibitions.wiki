@@ -4,7 +4,7 @@
 * Descriptions should put the item into context with your larger theme, and ideally the overall exhibition theme
   * They should be lively & engaging, too!
 * Keep in mind that items are to be selected for their _national_ significance
-* For help writing clear descriptions, you may find the [Hemingway App](http://www.hemingwayapp.com/), useful.  It is an automated tool that will check your descriptions for passive text, complex or hard to understand sentence structure, fragments, and opportunities to simplify word choice
+* For help writing clear descriptions, you may find the [Hemingway App](http://www.hemingwayapp.com/), useful.  It is an automated tool that will check your descriptions for passive text, complex or hard to understand sentence structure, fragments, and opportunities to simplify word choice. It's just a tool and isn't required - so don't worry about it too much.
   * Aim for your description to score 'in the green'
 
 ### Overall Case Descriptions 
