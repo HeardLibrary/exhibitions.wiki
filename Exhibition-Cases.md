@@ -1,15 +1,15 @@
 ### 50th Anniversary of Vanderbilt Special Collections
-* Curators: `@kismith`, `@celiaswalker`
+* Curators: `@kismith`
 
 |Topic|Notes|Case #s|
 |:-------|:-----|-----:|
 |Incunabula|    |Pedestal 097|
 |First Editions|   |Pedestal 099|
-|Millionth Volumes|    |Pedestal 122|
+|Artists' Books|    |Pedestal 122|
 |Manuscripts|    |Pedestal 125|
 |Wunderkammen|    |Pedestal 127|
-|TBA|     |Inset Case (right)|
-|TBA|     |Inset Case (left)|
+|Commemorative Books|     |Inset Case (right)|
+|Politics and Journalism|     |Inset Case (left)|
 
 ### Photography: Daguerre to Digital
 * Curators: `@CarlaBeals`, `@MaryAnneC`
@@ -37,11 +37,10 @@
 
 |Topic|Notes| Case #s|
 |:-------|:-----|-----:|
-|Crooks/Robbers|     |Pedestal 096|
+|Notorious|     |Pedestal 096|
 |Leopold and Loeb|     |Pedestal 120|
 |The Crime of the Century|     |Pedestal 121|
-|Making Money from Murder|     |Pedestal 126|
-|Assassins|     |Pedestal near elevator|
+|Lynette "Squeaky" Fromme|     |Pedestal 129|
 
 ### Ingram Hall: History of Recorded Sound
 * Curators: `@smanus`, `@schaubja`
