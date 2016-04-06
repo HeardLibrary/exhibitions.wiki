@@ -8,6 +8,7 @@
 * [Intro to VRA Core](http://www.loc.gov/standards/vracore/VRA_Core4_Intro.pdf)
 * [VRA element description spec](http://www.loc.gov/standards/vracore/VRA_Core4_Element_Description.pdf)
 * [Element outline](http://www.loc.gov/standards/vracore/VRA_Core4_Outline.pdf)
+
 #### Dublin Core
 * [URL for Dublin Core schema](http://dublincore.org/documents/2012/06/14/dcmi-terms/)
 * [Dublin Core Namespace Declarations](http://dublincore.org/documents/dc-xml-guidelines/#DCMINS)
