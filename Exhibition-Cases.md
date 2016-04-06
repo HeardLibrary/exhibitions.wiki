@@ -3,27 +3,27 @@
 ### Visualizing Relationships Across the Southern Artists' Books Collection
 * Sara Sterkenburg, Mary Anne Caton
 
-|Topic|Notes|Case #s|
-|:-------|:-----|-----:|
-|TBA|    |Pedestal 097|
-|Oldest books in the collection|   |Pedestal 099|
-|Most connected nodes|    |Pedestal 122|
-|Institution where the most artists were educated|    |Pedestal 125|
-|Artists from Outside the US|    |Pedestal 127|
-|Tennessee Books|     |Inset Case (right)|
-|Unique Books|     |Inset Case (left)|
+|Topic|Case #s|
+|:-------|-----:|
+|TBA|Pedestal 097|
+|Oldest books in the collection|edestal 099|
+|Most connected nodes|Pedestal 122|
+|Institution where the most artists were educated|Pedestal 125|
+|Artists from Outside the US|Pedestal 127|
+|Tennessee Books|Inset Case (right)|
+|Unique Books|Inset Case (left)|
 
 ### French Enlightenment
 * Curators: Students in FRENCH-8040
 
 |Topic | Case #s|
 |:-------|-----:|
-|An (im)Moral Education|    |112|
-|Touching the Text: Reading Pleasure in the 18th Century|    |115|
-|The Erotic of the Exotic in 18th Century Literature|    |113, 114|
-|Making an Impression|     |Pedestal 110|
-|Contrasts in Society, Manifested through Bookmaking|     |Pedestal 117|
-|Between the Lines: Non-textual Elements|     |Pedestal 119|
+|An (im)Moral Education|112|
+|Touching the Text: Reading Pleasure in the 18th Century|115|
+|The Erotic of the Exotic in 18th Century Literature|113, 114|
+|Making an Impression|Pedestal 110|
+|Contrasts in Society, Manifested through Bookmaking|Pedestal 117|
+|Between the Lines: Non-textual Elements|Pedestal 119|
 
 ### The Art of the Book
 * Curators: Students of HISTART-2288
@@ -40,7 +40,7 @@
 
 ### Oral Histories and Student Projects
 
-|Topic|Notes| Case #s|
+|Topic|Case #s|
 |:-------|-----:|
 |TBA|Pedestal 096|
 |TBA|Pedestal 120|
