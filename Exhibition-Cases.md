@@ -1,89 +1,94 @@
-### 50th Anniversary of Vanderbilt Special Collections
-* Curators: `@kismith`
+## 2016 Exhibition
+
+### Visualizing Relationships Across the Southern Artists' Books Collection
+* Sara Sterkenburg, Mary Anne Caton
 
 |Topic|Notes|Case #s|
 |:-------|:-----|-----:|
-|Incunabula|    |Pedestal 097|
-|First Editions|   |Pedestal 099|
-|Artists' Books|    |Pedestal 122|
-|Manuscripts|    |Pedestal 125|
-|Wunderkammen|    |Pedestal 127|
-|Commemorative Books|     |Inset Case (right)|
-|Politics and Journalism|     |Inset Case (left)|
+|TBA|    |Pedestal 097|
+|Oldest books in the collection|   |Pedestal 099|
+|Most connected nodes|    |Pedestal 122|
+|Institution where the most artists were educated|    |Pedestal 125|
+|Artists from Outside the US|    |Pedestal 127|
+|Tennessee Books|     |Inset Case (right)|
+|Unique Books|     |Inset Case (left)|
 
-### Photography: Daguerre to Digital
-* Curators: `@CarlaBeals`, `@MaryAnneC`
+### French Enlightenment
+* Curators: Students in FRENCH-8040
 
-|Topic |Notes| Case #s|
-|:-------|:-----|-----:|
-|Discovering Your World|    |112|
-|That Kodak Moment: Memory-Making (I)|    |115|
-|That Kodak Moment: Memory-Making (II)|    |113, 114|
-|Stereopticon & Stereo Cards|     |Pedestal 110|
-|19th Century YouTube|     |Pedestal 117|
-|Jack Corn and Social Change|     |Pedestal 119|
+|Topic | Case #s|
+|:-------|-----:|
+|An (im)Moral Education|    |112|
+|Touching the Text: Reading Pleasure in the 18th Century|    |115|
+|The Erotic of the Exotic in 18th Century Literature|    |113, 114|
+|Making an Impression|     |Pedestal 110|
+|Contrasts in Society, Manifested through Bookmaking|     |Pedestal 117|
+|Between the Lines: Non-textual Elements|     |Pedestal 119|
 
-### Visualizing Data
-|Topic|Curator|Notes| Case #s|
-|:-------|:----|:-----|-----:|
-|Visualizing Astronomical Data|`@sappenc`|     |102|
-|Maps |`@langsdlc`|     |106, 107|
-|Enrico Caruso Postcards|`@MaryAnneC`,`@CarlaBeals`|     |108|
-|Letters of Flannery O'Connor|`@suellenstringer-hye`|     |109|
-|Minecraft Project|`@CliffordAnderson`|     |Pedestal 124|
+### The Art of the Book
+* Curators: Students of HISTART-2288
 
-### Crime in the Archives
-* Curators: `@kismith`, `@celiaswalker`
+|Topic| Case #s|
+|:-------|-----:|
+|Music|102|
+|Letterforms and Bibles |106, 107|
+|Medicine|108|
+|Travel|109|
+|Women's Experience|Pedestal 124|
+|Memory|Pedestal 120|
+|Materials|Pedestal 123|
 
-|Topic|Notes| Case #s|
-|:-------|:-----|-----:|
-|Notorious|     |Pedestal 096|
-|Leopold and Loeb|     |Pedestal 120|
-|The Crime of the Century|     |Pedestal 121|
-|Lynette "Squeaky" Fromme|     |Pedestal 129|
-
-### Ingram Hall: History of Recorded Sound
-* Curators: `@smanus`, `@schaubja`
+### Oral Histories and Student Projects
 
 |Topic|Notes| Case #s|
-|:-------|:-----|-----:|
-|Early History of Recorded Sound|    |1|
-|Tape & Transition to Stereo|    |2|
-|Cover art|    |3|
-|Album as concept|    |4|
-|Digital Revolution|    |5|
+|:-------|-----:|
+|TBA|Pedestal 096|
+|TBA|Pedestal 120|
+|TBA|Pedestal 121|
+|TBA|Pedestal 129|
 
-### Divinity Library: Vanderbilt Judaica Collection: 70 Years in the Making
-* Curator: `@cylew`
+### Ingram Hall: TBA
+* Curator: Sara Manus
 
-|Topic|Notes| Case #s|
-|:-------|:-----|-----:|
-|Rosenzweig|     |1|
-|Star of Redemption|     |2|
-|Buber|     |3|
-|Glatzer|     |4|
-|Kuhlman|     |5|
-|Elbogen|     |6|
-|Teitlebaum|     |7|
-|Loventhal|     |8|
-|Goodhart|     |9|
-|Eskind and Silberman|     |10|
-|Zimmerman|     |11|
-|Jewels of the Judaica Collection|     |12|
+|Topic|Case #s|
+|:-------|-----:|
+|TBA |1|
+|TBA |2|
+|TBA |3|
+|TBA |4|
+|TBA |5|
 
-### Peabody Library: Culture in Children's Literature
-* Curator: `@KatherineCostin`
+### Divinity Library: Syriaca
+* Curator: Charlotte Lew, Professor Dave Michelson
 
-|Topic|Notes| Case #s|
-|:-------|:-----|-----:|
-|Stories Based in Tradition|     |1|
-|Evolution to Multicultural Children's Literature|     |2|
+|Topic| Case #s|
+|:-------|-----:|
+|TBA |1|
+|TBA |2|
+|TBA |3|
+|TBA |4|
+|TBA |5|
+|TBA |6|
+|TBA |7|
+|TBA |8|
+|TBA |9|
+|TBA |10|
+|TBA |11|
+|TBA |12|
 
-### 1941-Era Cases: Picturing Our World
-* Curators: `@kismith`, `@celiaswalker`
+### Peabody Library: TBA
+* Curator: Kate Costin
 
-|Topic|Notes| Case #s|
-|:-------|:-----|-----:|
-|Visual Systems of Organization|     |1|
-|Visualizing Our World|     |2|
-|Navigation and Documentation|     |3|
+|Topic Case #s|
+|:-------|-----:|
+|TBA |1|
+|TBA |2|
+
+### 1941-Era Cases: Highlighting Dean's Fellows and Student Projects at the Library
+* Curator: Mary Anne Caton
+
+|Topic| Case #s|
+|:-------|-----:|
+|TBA |1|
+|TBA |2|
+|TBA |3|
