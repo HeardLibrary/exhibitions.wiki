@@ -13,7 +13,7 @@
 |Tennessee Books|Inset Case (right)|
 |Unique Books|Inset Case (left)|
 
-### French Enlightenment
+### Sensuality and Textuality: Experiencing the 18th Century Book
 * Curators: Students in FRENCH-8040
 
 |Topic | Case #s|
@@ -25,7 +25,7 @@
 |Contrasts in Society, Manifested through Bookmaking|Pedestal 117|
 |Between the Lines: Non-textual Elements|Pedestal 119|
 
-### The Art of the Book
+### Book as Art: Medieval Necessity and Modern Invention
 * Curators: Students of HISTART-2288
 
 |Topic| Case #s|
